@@ -1,4 +1,5 @@
 import '@testing-library/jest-dom';
+
 // Полифилл для react-router и др.
 import { TextDecoder, TextEncoder } from 'util';
 

@@ -1,17 +1,18 @@
 import tailwindcss from '@tailwindcss/vite';
 import viteImagemin from '@vheemstra/vite-plugin-imagemin';
 import react from '@vitejs/plugin-react';
-import { execSync } from 'child_process';
 import imageminGifsicle from 'imagemin-gifsicle';
 import imageminMozjpeg from 'imagemin-mozjpeg';
 import imageminPngQuant from 'imagemin-pngquant';
 import imageminSvgo from 'imagemin-svgo';
 import imageminWebp from 'imagemin-webp';
-import dns from 'node:dns';
-import path from 'path';
 import { visualizer } from 'rollup-plugin-visualizer';
 import { defineConfig, loadEnv } from 'vite';
 import Inspect from 'vite-plugin-inspect';
+
+import { execSync } from 'child_process';
+import dns from 'node:dns';
+import path from 'path';
 
 import pkg from './package.json' with { type: 'json' };
 
